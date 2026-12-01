@@ -234,8 +234,7 @@ Tu veux devenir expert dans la manipulation des boucles Python ? Passons à la p
 
 Dans ce challenge, tu vas t'exercer à utiliser diverses boucles `for` et `while`. Essaie de choisir le type de boucle le plus adéquat de telle sorte à simplifier ton code.
 
-Crée une copie du notebook ci-après et réalise les missions qui s'y trouvent : [1.4 Python - Loops](https://colab.research.google.com/github/simplonco/data-1-4-python-loops/blob/main/challenge.ipynb)  
-Une fois réalisé, poste le lien vers ton notebook en commentaire pour validation, sans oublier de le rendre accessible en lecture pour toute personne disposant du lien.
+Crée une copie du notebook ci-après et réalise les missions qui s'y trouvent : [1.4 Python - Loops](https://colab.research.google.com/github/simplonco/data-1-4-python-loops/blob/main/challenge.ipynb)
 
 Tu trouveras aussi tous les exercices du notebook ci-dessous.
 
@@ -275,9 +274,8 @@ Le résultat doit ressembler à ceci :
 
 ![](images/sortie-attendue-mission-6.png)
 
-### Critères de validation
+### Critères de réussite
 
-* Le fichier en lien est consultable
 * Toutes les questions sont résolues
 
 ---
