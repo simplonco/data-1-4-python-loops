@@ -12,6 +12,12 @@ Dans cette ressource, on va continuer à progresser sur les boucles en Python, e
 - ✅ Manipuler des boucles `while`
 - ✅ Savoir utiliser les instructions `break` et `continue`
 
+## Pré-requis
+
+Avoir validé la ressource suivante :
+
+[Voir la ressource "1.3 Python - Loop Introduction"](https://simplonco.github.io/data-1-3-python-loop-introduction/)
+
 ## L'importance des boucles
 
 Les boucles sont importantes en programmation informatique, car elles permettent d'exécuter un bloc de code de manière répétée et autant de fois que nécessaire. Vous serez souvent confronté à des situations où vous aurez besoin d'utiliser un morceau de code à plusieurs reprises, mais vous ne voulez pas écrire la même ligne de code plusieurs fois.  
